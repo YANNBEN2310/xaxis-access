@@ -1,7 +1,7 @@
 {
   "version": 1,
   "enabled": true,
-  "issued": "2026-11-20T15:54:50+00:00",
+  "issued": "2026-11-26T11:15:01+00:00",
   "salt": "536649bc5c89890524d13779e08325a4",
   "encoding": "tfng-1",
   "roles": {
@@ -156,6 +156,19 @@
       }
     },
     {
+      "email": "91619979030aa718bfa87c67b6dd349a3be83b35856db35d8d4b9acef88a1fe6",
+      "role": "ⴽⴻⴷⵜⵔⵣⵞⴺⵙⵃⵣⵒ",
+      "password": {
+        "salt": "3f0430c8de5f9d6a12208ee338884248",
+        "iterations": 300000,
+        "hash": "5df8ab702ceacfd4628c1e3900989d3b2f486b345dfcaaa15b4a7c53df301bd9"
+      },
+      "exclude": [
+        "ⵢⴾⵋⵀⴸⵄⵎⵊⵖⵢⵔⵉ"
+      ],
+      "rev": 1795691701
+    },
+    {
       "email": "2918ba63d41a44aa1cfc523e7dd54ebdca7d4dd40ceaa94d10d6c3cf0b3d4678",
       "role": "ⵒⵝⴸⵅⵣⴸⵤⵀⵏⵈⵡⵂ",
       "password": {
@@ -174,5 +187,5 @@
       }
     }
   ],
-  "signature": "OeVjEtJlIwzlzisDgL/cY4F9e0XaFZDssCD7oYOZIa4ZdwplgYyoxEBh80M3rFKCK4zOABmMY+A/e4RgnCzFDA=="
+  "signature": "tHH1vuWGPqga7vzQMASZjjrytkufhyyCjtVoKRhXEzTfBwGCQNjyiICG9uE/pmawJOk16ObntwyTaUQYFekpBQ=="
 }
